@@ -4,7 +4,7 @@ default: all
 
 .DEFAULT:
 	cd src && $(MAKE) $@
-
+;asdkljdklsa
 install:
 	cd src && $(MAKE) $@
 
