@@ -8,4 +8,4 @@ default: all
 install:
 	cd src && $(MAKE) $@
 
-.PHONY: install
+.PHONY: install-build
